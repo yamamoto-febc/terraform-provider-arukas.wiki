@@ -67,7 +67,7 @@ Available commands are:
 ```bash
 $ cd ~/terraform
 # ダウンロード
-$ curl -L https://github.com/yamamoto-febc/terraform-provider-arukas/releases/download/v0.0.1-alpha/terraform-provider-arukas_darwin-amd64.zip > terraform-provider-arukas.zip
+$ curl -L https://github.com/yamamoto-febc/terraform-provider-arukas/releases/download/v0.0.2/terraform-provider-arukas_darwin-amd64.zip > terraform-provider-arukas.zip
 # 展開
 $ unzip terraform-provider-arukas.zip
 
