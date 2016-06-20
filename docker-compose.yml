@@ -1,0 +1,9 @@
+version: '2'
+services:
+  gollum:
+    build: .
+    ports:
+      - "80:80"
+    volumes:
+      - $PWD:/wiki
+    command: ["gollum", "--port", "80" , "--allow-uploads" ]
