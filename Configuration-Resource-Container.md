@@ -77,6 +77,7 @@ resource "arukas_container" "foobar" {
 | `app_id`                | Arukas APP ID        | -                                          |
 | `port_mappings`         | ポートマッピング       | コンテナ/公開ポートのマッピング情報              |
 | - `host`                | 格納先ホスト名         | コンテナが稼働しているホストのFQDN              |
+| - `ipaddress`           | 格納先ホストIP         | コンテナが稼働しているホストのIP(v0.0.2で導入)    |
 | - `container_port`      | コンテナ側ポート       | [`ports`](#ports)パラメータで指定したポート    |
 | - `service_port`        | 公開ポート            | コンテナ上で実際に公開しているポート             |
 
